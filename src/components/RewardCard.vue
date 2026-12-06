@@ -1,30 +1,30 @@
 <template>
-    <div class="card_container card_radius">
-        <article class="card">
-            <div class="card_header">
-                <p class="card_title">{{ title }}</p>
-                <figure class="card_thumbnail">
-                    <img :src="image_url" class="card_image">
-                </figure>
-            </div>
-            <div class="card_body">
-                <p class="card_description">{{ description }}</p>
-            </div>    
-        </article>
-    </div>
+  <div class="card_container card_radius">
+    <article class="card">
+      <div class="card_header">
+        <p class="card_title">{{ title }}</p>
+        <figure class="card_thumbnail">
+          <img :src="image_url" class="card_image">
+        </figure>
+      </div>
+      <div class="card_body">
+        <p class="card_description">{{ description }}</p>
+      </div>    
+    </article>
+  </div>
 </template>
 
 <script setup>
 defineProps({
-    title: String,
-    description: String,
-    image_url: String,
+  title: String,
+  description: String,
+  image_url: String,
 })
 </script>
 
 <script>
 export default {
-    name: 'RewardCard',
+  name: 'RewardCard',
 }
 </script>
 
