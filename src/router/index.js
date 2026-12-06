@@ -21,6 +21,11 @@ const router = createRouter({
             component: () => import('../views/CommercialLaw.vue'),
         },
         {
+            path: '/public-keys',
+            name: 'public-keys',
+            component: () => import('../views/PublicKeys.vue'),
+        },
+        {
             path: '/userdata-external-transmission',
             name: 'userdata-external-transmission',
             component: () => import('../views/UserdataExternalTransmission.vue'),
